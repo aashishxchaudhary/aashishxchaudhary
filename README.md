@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**aashishxchaudhary/aashishxchaudhary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=58A6FF&background=0D1117&multiline=true&repeat=false&width=96&height=24&duration=240&pause=0&delay=400&lines=%C2%A0%C2%A0%24%20whoami" alt="$ whoami"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=3FB950&background=0D1117&multiline=true&repeat=false&width=231&height=34&duration=690&pause=180&delay=1090&lines=%C2%A0%C2%A0Aashish%20Kumar%20Chaudhary" alt="output"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=58A6FF&background=0D1117&multiline=true&repeat=false&width=159&height=24&duration=450&pause=0&delay=2680&lines=%C2%A0%C2%A0%24%20cat%20about.txt" alt="$ cat about.txt"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=3FB950&background=0D1117&multiline=true&repeat=false&width=483&height=54&duration=1530&pause=180&delay=3580;0&lines=%C2%A0%C2%A0Cybersecurity%20enthusiast%20%7C%20B.Tech%20CSE%20%40%20SRM%20Trichy%C2%A0;%C2%A0%C2%A0Loves%20breaking%20things%20to%20understand%20them%2C%20and%20AI%2FML" alt="output"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=58A6FF&background=0D1117&multiline=true&repeat=false&width=159&height=24&duration=450&pause=0&delay=7720&lines=%C2%A0%C2%A0%24%20ls%20what_i_do%2F" alt="$ ls what_i_do/"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=3FB950&background=0D1117&multiline=true&repeat=false&width=456&height=94&duration=1440&pause=180&delay=8620;0;0;0&lines=%C2%A0%C2%A0%5B%2B%5D%20VAPT%3A%20web%20apps%20and%20networks%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0;%C2%A0%C2%A0%5B%2B%5D%20Security%20research%20and%20responsible%20disclosure;%C2%A0%C2%A0%5B%2B%5D%20AI%2FML%20for%20smarter%20security%20tools%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0;%C2%A0%C2%A0%5B%2B%5D%20Full-stack%3A%20React%2C%20Node.js%2C%20MongoDB%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0" alt="output"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=58A6FF&background=0D1117&multiline=true&repeat=false&width=159&height=24&duration=450&pause=0&delay=15820&lines=%C2%A0%C2%A0%24%20cat%20tools.txt" alt="$ cat tools.txt"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=3FB950&background=0D1117&multiline=true&repeat=false&width=438&height=74&duration=1380&pause=180&delay=16720;0;0&lines=%C2%A0%C2%A0Python%2C%20Java%2C%20Bash%2C%20C%2C%20C%2B%2B%2C%20JavaScript%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0;%C2%A0%C2%A0Burp%2C%20ZAP%2C%20Nmap%2C%20Wireshark%2C%20Metasploit%2C%20sqlmap;%C2%A0%C2%A0Linux%2C%20Kali%2C%20Git%2C%20React%2C%20Node.js%2C%20MongoDB%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0" alt="output"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=58A6FF&background=0D1117&multiline=true&repeat=false&width=204&height=24&duration=600&pause=0&delay=22120&lines=%C2%A0%C2%A0%24%20cat%20highlights.txt" alt="$ cat highlights.txt"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=3FB950&background=0D1117&multiline=true&repeat=false&width=420&height=74&duration=1320&pause=180&delay=23170;0;0&lines=%C2%A0%C2%A0%5B%2A%5D%202%20VAPT%20%2F%20cybersecurity%20internships%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0;%C2%A0%C2%A0%5B%2A%5D%2070%2B%20TryHackMe%20labs%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0;%C2%A0%C2%A0%5B%2A%5D%20DCSC%20certified%20%7C%20Wiz%20Pentest%20Masterclass" alt="output"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=58A6FF&background=0D1117&multiline=true&repeat=false&width=159&height=24&duration=450&pause=0&delay=28390&lines=%C2%A0%C2%A0%24%20cat%20motto.txt" alt="$ cat motto.txt"/><br>
+<img align="top" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&color=3FB950&background=0D1117&multiline=true&repeat=false&width=519&height=34&duration=1650&pause=180&delay=29290&lines=%C2%A0%C2%A0%22Curiosity%20is%20the%20one%20exploit%20that%20never%20gets%20patched.%22" alt="output"/><br>
